@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ksba.or.kr/sitemap.xml
